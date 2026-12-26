@@ -1,2 +1,2 @@
 # Vibezone
-Music and video downloader 
+vibezone Music and video downloads
